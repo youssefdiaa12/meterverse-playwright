@@ -1,0 +1,9 @@
+
+{
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "HEADED=1 cucumber-js",
+    "build": "tsc -p tsconfig.json",
+    "clean": "rimraf dist reports"
+  }
+}
